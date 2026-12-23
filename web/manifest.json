@@ -1,0 +1,9 @@
+{
+  "name": "Mini Chat",
+  "short_name": "Mini Chat",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#008577",
+  "description": "A simple Flutter Mini Chat application"
+}
